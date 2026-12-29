@@ -11,4 +11,14 @@
 - GitHub Raw: `https://raw.githubusercontent.com/aohu20/win7-apps/main/...`
 - ghfast 镜像: `https://ghfast.top/https://raw.githubusercontent.com/aohu20/win7-apps/main/...`
 
-下载完成后客户端校验 SHA256，再解压安装到 `Win7存储点位/Win7_Sim/应用商店/<id>/`。当前收录 55 款应用。
+下载完成后客户端校验 SHA256，再解压安装到 `Win7存储点位/Win7_Sim/应用商店/<id>/`。当前收录 55 款应用 + 10 个 AI 模型（共 65 个条目）。
+
+
+## AI 模型（Release models-v1）
+
+应用商店同时提供 10 个离线 AI 模型，托管在本仓库 Release `models-v1`：
+
+- DistilBERT Base、DistilGPT-2、BERT 中文 Base、BERT 英文 Base、GPT-2 124M
+- Whisper Small、FLAN-T5 Base、Qwen2.5 0.5B Instruct、Qwen2.5 Coder 0.5B、GPT-2 Medium 355M
+
+模型以 `models/<model_id>.zip` 形式在 `store.json` 中登记（`kind: "model"`），客户端下载并校验 SHA256 后安装到 `Win7_Sim/模型/<model_id>`。

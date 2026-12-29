@@ -1,8 +1,8 @@
 {
  "name": "Win7 应用商店独立云端",
- "version": 2,
+ "version": 3,
  "updated": "2026-12-29",
- "notes": "独立仓库 aohu20/win7-apps，应用包与索引均从该云端下载，不随 Win7 主包分发。",
+ "notes": "独立仓库 aohu20/win7-apps：55 款应用（apps/*.w7app）+ 10 个 AI 模型（Release models-v1），均从该云端按需下载。",
  "source": "https://github.com/aohu20/win7-apps",
  "apps": [
   {
@@ -829,6 +829,226 @@
    "sha256": "307d1c77ac0e51a3045fc34a7e7f0e2da987ba03a84aa4c5734966ce9970b7da",
    "author": "aohu20",
    "updated": "2026-12-29"
+  },
+  {
+   "id": "ai-distilbert-base-uncased",
+   "name": "DistilBERT Base",
+   "version": "1.0",
+   "kind": "model",
+   "model_id": "distilbert-base-uncased",
+   "category": "AI 模型",
+   "icon": "wmp",
+   "desc": "轻量英文语义理解模型（distilbert-base-uncased），约 257 MB，适合文本分类与特征提取。",
+   "file": "models/distilbert-base-uncased.zip",
+   "size": 268654091,
+   "sha256": "83b66dc95f80f89dde3220ba5404fd2b020e6cc79678a340a4eb6e3c31986ec7",
+   "author": "Hugging Face / aohu20",
+   "updated": "2026-12-29",
+   "w": 640,
+   "h": 420,
+   "url": "https://github.com/aohu20/win7-apps/releases/download/models-v1/distilbert-base-uncased.zip",
+   "urls": [
+    "https://github.com/aohu20/win7-apps/releases/download/models-v1/distilbert-base-uncased.zip",
+    "https://ghfast.top/https://github.com/aohu20/win7-apps/releases/download/models-v1/distilbert-base-uncased.zip"
+   ]
+  },
+  {
+   "id": "ai-distilgpt2",
+   "name": "DistilGPT-2",
+   "version": "1.0",
+   "kind": "model",
+   "model_id": "distilgpt2",
+   "category": "AI 模型",
+   "icon": "wmp",
+   "desc": "轻量英文文本生成模型（distilgpt2），约 340 MB，生成速度快。",
+   "file": "models/distilgpt2.zip",
+   "size": 355680632,
+   "sha256": "a65c7c15fef40385b1f0dbcce4540b50931fbcc6bc42e7433bcc1c823845e708",
+   "author": "Hugging Face / aohu20",
+   "updated": "2026-12-29",
+   "w": 640,
+   "h": 420,
+   "url": "https://github.com/aohu20/win7-apps/releases/download/models-v1/distilgpt2.zip",
+   "urls": [
+    "https://github.com/aohu20/win7-apps/releases/download/models-v1/distilgpt2.zip",
+    "https://ghfast.top/https://github.com/aohu20/win7-apps/releases/download/models-v1/distilgpt2.zip"
+   ]
+  },
+  {
+   "id": "ai-bert-base-chinese",
+   "name": "BERT 中文 Base",
+   "version": "1.0",
+   "kind": "model",
+   "model_id": "bert-base-chinese",
+   "category": "AI 模型",
+   "icon": "wmp",
+   "desc": "中文语义理解模型（bert-base-chinese），约 393 MB。",
+   "file": "models/bert-base-chinese.zip",
+   "size": 411847773,
+   "sha256": "a44d2cc93e8d6f0cb311c5eb7a918a279e1e3ca6f17359e5cbeff72b83a80c60",
+   "author": "Hugging Face / aohu20",
+   "updated": "2026-12-29",
+   "w": 640,
+   "h": 420,
+   "url": "https://github.com/aohu20/win7-apps/releases/download/models-v1/bert-base-chinese.zip",
+   "urls": [
+    "https://github.com/aohu20/win7-apps/releases/download/models-v1/bert-base-chinese.zip",
+    "https://ghfast.top/https://github.com/aohu20/win7-apps/releases/download/models-v1/bert-base-chinese.zip"
+   ]
+  },
+  {
+   "id": "ai-bert-base-uncased",
+   "name": "BERT 英文 Base",
+   "version": "1.0",
+   "kind": "model",
+   "model_id": "bert-base-uncased",
+   "category": "AI 模型",
+   "icon": "wmp",
+   "desc": "英文语义理解模型（bert-base-uncased），约 421 MB。",
+   "file": "models/bert-base-uncased.zip",
+   "size": 440917416,
+   "sha256": "83a32c5048e7ff618cfb63f41baf49a01ef733087a1f6326ecf7bef7a2245621",
+   "author": "Hugging Face / aohu20",
+   "updated": "2026-12-29",
+   "w": 640,
+   "h": 420,
+   "url": "https://github.com/aohu20/win7-apps/releases/download/models-v1/bert-base-uncased.zip",
+   "urls": [
+    "https://github.com/aohu20/win7-apps/releases/download/models-v1/bert-base-uncased.zip",
+    "https://ghfast.top/https://github.com/aohu20/win7-apps/releases/download/models-v1/bert-base-uncased.zip"
+   ]
+  },
+  {
+   "id": "ai-gpt2",
+   "name": "GPT-2 124M",
+   "version": "1.0",
+   "kind": "model",
+   "model_id": "gpt2",
+   "category": "AI 模型",
+   "icon": "wmp",
+   "desc": "英文文本生成模型（gpt2），约 526 MB。",
+   "file": "models/gpt2.zip",
+   "size": 550961197,
+   "sha256": "7dd1df50821b3d2962400d43ddc3c619475fceb13bed213aa1b771d3cd54e824",
+   "author": "Hugging Face / aohu20",
+   "updated": "2026-12-29",
+   "w": 640,
+   "h": 420,
+   "url": "https://github.com/aohu20/win7-apps/releases/download/models-v1/gpt2.zip",
+   "urls": [
+    "https://github.com/aohu20/win7-apps/releases/download/models-v1/gpt2.zip",
+    "https://ghfast.top/https://github.com/aohu20/win7-apps/releases/download/models-v1/gpt2.zip"
+   ]
+  },
+  {
+   "id": "ai-whisper-small",
+   "name": "Whisper Small",
+   "version": "1.0",
+   "kind": "model",
+   "model_id": "whisper-small",
+   "category": "AI 模型",
+   "icon": "wmp",
+   "desc": "语音识别模型（openai/whisper-small），约 927 MB。",
+   "file": "models/whisper-small.zip",
+   "size": 971097359,
+   "sha256": "ec5d7454e3242f6c60409b0b61ed999fb1613a7c2f77217c0c7f81bba4820980",
+   "author": "Hugging Face / aohu20",
+   "updated": "2026-12-29",
+   "w": 640,
+   "h": 420,
+   "url": "https://github.com/aohu20/win7-apps/releases/download/models-v1/whisper-small.zip",
+   "urls": [
+    "https://github.com/aohu20/win7-apps/releases/download/models-v1/whisper-small.zip",
+    "https://ghfast.top/https://github.com/aohu20/win7-apps/releases/download/models-v1/whisper-small.zip"
+   ]
+  },
+  {
+   "id": "ai-flan-t5-base",
+   "name": "FLAN-T5 Base",
+   "version": "1.0",
+   "kind": "model",
+   "model_id": "flan-t5-base",
+   "category": "AI 模型",
+   "icon": "wmp",
+   "desc": "指令理解与文本生成模型（google/flan-t5-base），约 948 MB。",
+   "file": "models/flan-t5-base.zip",
+   "size": 993566163,
+   "sha256": "b841185bf2f5af1e723b757dcabdeb651e3ef704d826c01f0718ee30083cf727",
+   "author": "Hugging Face / aohu20",
+   "updated": "2026-12-29",
+   "w": 640,
+   "h": 420,
+   "url": "https://github.com/aohu20/win7-apps/releases/download/models-v1/flan-t5-base.zip",
+   "urls": [
+    "https://github.com/aohu20/win7-apps/releases/download/models-v1/flan-t5-base.zip",
+    "https://ghfast.top/https://github.com/aohu20/win7-apps/releases/download/models-v1/flan-t5-base.zip"
+   ]
+  },
+  {
+   "id": "ai-qwen2.5-0.5b-instruct",
+   "name": "Qwen2.5 0.5B Instruct",
+   "version": "1.0",
+   "kind": "model",
+   "model_id": "qwen2.5-0.5b-instruct",
+   "category": "AI 模型",
+   "icon": "wmp",
+   "desc": "中英对话模型（Qwen2.5-0.5B-Instruct），约 954 MB。",
+   "file": "models/qwen2.5-0.5b-instruct.zip",
+   "size": 999587955,
+   "sha256": "67372df1f03b0daa1824b58ad4980f4ff1d1e695294829ac0c13b831b7e5cac4",
+   "author": "Hugging Face / aohu20",
+   "updated": "2026-12-29",
+   "w": 640,
+   "h": 420,
+   "url": "https://github.com/aohu20/win7-apps/releases/download/models-v1/qwen2.5-0.5b-instruct.zip",
+   "urls": [
+    "https://github.com/aohu20/win7-apps/releases/download/models-v1/qwen2.5-0.5b-instruct.zip",
+    "https://ghfast.top/https://github.com/aohu20/win7-apps/releases/download/models-v1/qwen2.5-0.5b-instruct.zip"
+   ]
+  },
+  {
+   "id": "ai-qwen2.5-coder-0.5b-instruct",
+   "name": "Qwen2.5 Coder 0.5B",
+   "version": "1.0",
+   "kind": "model",
+   "model_id": "qwen2.5-coder-0.5b-instruct",
+   "category": "AI 模型",
+   "icon": "wmp",
+   "desc": "代码生成模型（Qwen2.5-Coder-0.5B-Instruct），约 954 MB。",
+   "file": "models/qwen2.5-coder-0.5b-instruct.zip",
+   "size": 999588052,
+   "sha256": "5e336cfc05904d95fb600c82e977d440556b7608fef77eae2342cdbc0555fbfd",
+   "author": "Hugging Face / aohu20",
+   "updated": "2026-12-29",
+   "w": 640,
+   "h": 420,
+   "url": "https://github.com/aohu20/win7-apps/releases/download/models-v1/qwen2.5-coder-0.5b-instruct.zip",
+   "urls": [
+    "https://github.com/aohu20/win7-apps/releases/download/models-v1/qwen2.5-coder-0.5b-instruct.zip",
+    "https://ghfast.top/https://github.com/aohu20/win7-apps/releases/download/models-v1/qwen2.5-coder-0.5b-instruct.zip"
+   ]
+  },
+  {
+   "id": "ai-gpt2-medium",
+   "name": "GPT-2 Medium 355M",
+   "version": "1.0",
+   "kind": "model",
+   "model_id": "gpt2-medium",
+   "category": "AI 模型",
+   "icon": "wmp",
+   "desc": "英文文本生成模型（gpt2-medium），约 1.5 GB。",
+   "file": "models/gpt2-medium.zip",
+   "size": 1522841153,
+   "sha256": "7b449b70ebea74f7ad810df6a37325010607e379fdf5f3bbf1ec63a36a6f7edf",
+   "author": "Hugging Face / aohu20",
+   "updated": "2026-12-29",
+   "w": 640,
+   "h": 420,
+   "url": "https://github.com/aohu20/win7-apps/releases/download/models-v1/gpt2-medium.zip",
+   "urls": [
+    "https://github.com/aohu20/win7-apps/releases/download/models-v1/gpt2-medium.zip",
+    "https://ghfast.top/https://github.com/aohu20/win7-apps/releases/download/models-v1/gpt2-medium.zip"
+   ]
   }
  ]
 }
