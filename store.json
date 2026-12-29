@@ -16,7 +16,7 @@
    "h": 460,
    "file": "apps/baseconv.w7app",
    "size": 1488,
-   "sha256": "1df27eb683a0acbb7e27bc7266f772b58a08d3a4707ab15445793313f4c9e48a",
+   "sha256": "c6bd2e86adf2a276c6c5f878cda452567a62dac58e4978af9f607094b76e7ef7",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -31,7 +31,7 @@
    "h": 520,
    "file": "apps/breakout.w7app",
    "size": 2190,
-   "sha256": "eb8abe77eae625babb76516c8b89bcfe3fea54441bab2d18579d0c8bdb4feaa2",
+   "sha256": "e9f756023f7044eb870d78adf21de4c56c47bba67892229fda0e26e556285c1a",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -46,7 +46,7 @@
    "h": 520,
    "file": "apps/calendarapp.w7app",
    "size": 2126,
-   "sha256": "8356adc2e0c110061cb9c9274b512fcd83a1ecad7f98636f525eda038c7c17af",
+   "sha256": "33f36415e6f7e6e06c72d1837100e724233950c7454272360c7105630e4d9801",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -61,7 +61,7 @@
    "h": 460,
    "file": "apps/clipboardhist.w7app",
    "size": 1567,
-   "sha256": "3d1d82d5b8218f1c59118659d66788ee434ee8648be093002c8dfff6f56948fc",
+   "sha256": "6594d26b4b8dde9c13bca2d7889e15258467ca4ac0ee12ef2d0e9378d305d178",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -76,7 +76,7 @@
    "h": 440,
    "file": "apps/colortool.w7app",
    "size": 1854,
-   "sha256": "b2f7d4c8d909a946ae8967cdf22c06f8300be82fa3b0fd724d3b43a8d8ba82b2",
+   "sha256": "73d08a050e979a5299f4fb6a12dd1569a7e8c818d3c8987c70adb4f0e10f8607",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -91,7 +91,7 @@
    "h": 500,
    "file": "apps/csvview.w7app",
    "size": 1618,
-   "sha256": "94b9765b91f0021b2bfa04db14f42982555c240017d9658f1feebe6ef9fc9287",
+   "sha256": "58c17eaa870a43bc96464d5d086d19ccb16b7db69ccbe56cf5b0e8b7d668145c",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -106,7 +106,7 @@
    "h": 500,
    "file": "apps/datecalc.w7app",
    "size": 1709,
-   "sha256": "cc0baf53e338fdf9e87eefdbcfbcbb38cb40ab980a75cce2c1e51c70e5008bd1",
+   "sha256": "92369beff3933bc82dbdfdc1b36b937f7d3078793bcd240244896c88c5cb86d2",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -121,7 +121,7 @@
    "h": 540,
    "file": "apps/diffchecker.w7app",
    "size": 1470,
-   "sha256": "6ce21157d1403821c97f02fcf9fb46a4bc5249d65c76814172593c879217734f",
+   "sha256": "d1b8d717b89d55cb6df9337aff067f14714ed47e300ae21a5518d6a5ae9606db",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -136,7 +136,7 @@
    "h": 500,
    "file": "apps/diskusage.w7app",
    "size": 1706,
-   "sha256": "866a2184925ea3f01f3dde784348a6ac8749021b8e0a0f17905f7f30443146bc",
+   "sha256": "119de9766ce062006b81031d9fbdcafabc4cbeb790653c461b25007ea61ae96b",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -151,7 +151,7 @@
    "h": 500,
    "file": "apps/dupefinder.w7app",
    "size": 2101,
-   "sha256": "6c72d1f3e78be704fb45db3e6cfed3bc5e8f5eba17c2fcebc5f4e2cd3cff2619",
+   "sha256": "e88374f74a3bc2bf436807ea94a0b965334122f2c10a27c35c189088fc93d2d7",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -165,8 +165,8 @@
    "w": 760,
    "h": 500,
    "file": "apps/filesearch.w7app",
-   "size": 1748,
-   "sha256": "ab822797ef9a72c64471314be72c16782c24361530a612271968d05669da4e12",
+   "size": 1766,
+   "sha256": "e6f88344ad279dda7716372b2bf53e24ba0314f19258682b7126f4712bc90878",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -181,7 +181,7 @@
    "h": 500,
    "file": "apps/filesplit.w7app",
    "size": 1921,
-   "sha256": "59eef83412afe146a933cbee047daab935caa9bc5f67a8b2774db29077c41c7f",
+   "sha256": "554a67f01d82070a47c1e5613237f40bd604af22b4045827fbc595f58e95b721",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -196,7 +196,7 @@
    "h": 560,
    "file": "apps/gomoku.w7app",
    "size": 1707,
-   "sha256": "478d7509831587ec7727e530e7bb3455ad3fa26566617536122092bcfe16c12e",
+   "sha256": "7f3242ecf9ced97c6bbc06e1cd92f04fa9da750c1fa0ee8a0a922b968eb887a9",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -210,8 +210,8 @@
    "w": 640,
    "h": 460,
    "file": "apps/habit.w7app",
-   "size": 1847,
-   "sha256": "371cb2b7c004256c4afe89da8fa8231850227841bb76f7b98312d97353cd948b",
+   "size": 1850,
+   "sha256": "654775bad8b234b55be46fe1dc905b512696de68813d72634c7669a9fd3cf3dd",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -226,7 +226,7 @@
    "h": 560,
    "file": "apps/hashtool.w7app",
    "size": 2181,
-   "sha256": "a8acc22fb975a883786c93ed6f308a6f18b822a63fec3f410b9064794d3f2964",
+   "sha256": "e84f82d69fdf911fc4bebb29a901bd961cc94850984696513a684f9feb5ec057",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -241,7 +241,7 @@
    "h": 480,
    "file": "apps/idiom.w7app",
    "size": 3943,
-   "sha256": "83a2f8ad82d19111d57b38dc8249f17364ab14c219eafe198f5f5eb00ce973cd",
+   "sha256": "652a9e618923dd9b05906ef01b7a8765ab8e1f979efb20b8f51be0ac217e156c",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -256,7 +256,7 @@
    "h": 520,
    "file": "apps/jsonfmt.w7app",
    "size": 1491,
-   "sha256": "091ddf306ad2e58c99b1741be1dc7b59309bae02a38d097bd40bcb8cb035915c",
+   "sha256": "a44b75c484478ab7264b2c9c070378c7155a37ba77f65d468d34e2768051792b",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -270,8 +270,8 @@
    "w": 760,
    "h": 480,
    "file": "apps/ledger.w7app",
-   "size": 1894,
-   "sha256": "1e43090f17e0e4680d5167482d1003f0f86c14163316d17e42ca9ae400c3dd20",
+   "size": 1908,
+   "sha256": "01335562b9d3ce0491aa0be6d8f3b50112e7c1633f213ab6c59e9b4d1a48bb43",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -286,7 +286,7 @@
    "h": 520,
    "file": "apps/loan.w7app",
    "size": 1772,
-   "sha256": "b06d32b8bc3f5019bfeccf5ebe5456f7f24a40f4e6db4e4bd5c09c3f91d822b5",
+   "sha256": "f61cc1e7a01781319102e0a98330ed4f243f07e9a44d64e53499cee059a43345",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -301,7 +301,7 @@
    "h": 560,
    "file": "apps/markdown.w7app",
    "size": 2630,
-   "sha256": "d78baf375b5aa123bce94fbb542ad2f156e23712e59c18a30aff5b4e95825827",
+   "sha256": "d0464d823f2a71e865407f873e9146b22ce981f8fdc68197feac6aa12b29cdeb",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -316,7 +316,7 @@
    "h": 540,
    "file": "apps/mathtrain.w7app",
    "size": 1877,
-   "sha256": "267467b6983ed47cdbb4a9abc60fa7b403c244c8763b1ee5b302d32e3317e8d1",
+   "sha256": "e3e731f28cd8cb13aed4aad4b5ba0e55248e3dc0096d1cfda308cbcdc76ff015",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -331,7 +331,7 @@
    "h": 480,
    "file": "apps/maze.w7app",
    "size": 2316,
-   "sha256": "bdf58bacda31109b7b4fb8fffc127c119561e5e71f44659e1339442c43d47232",
+   "sha256": "2bab2f5794c30748d21ff08e115a9d25c2381f0886b6a8b9d56de2bfd75575cc",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -346,7 +346,7 @@
    "h": 460,
    "file": "apps/meetingplanner.w7app",
    "size": 1742,
-   "sha256": "051c38ee6b56a89ce042101b253018b3371e705b9cb82b60e0b173a9cff732fc",
+   "sha256": "1eb49fbed25fe43119540887e837388947ddb0e946b4465e49c59764aa1f1e70",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -361,7 +361,7 @@
    "h": 500,
    "file": "apps/memory.w7app",
    "size": 1941,
-   "sha256": "62a643fde6aff136fcc3647ebf5840d6fa18cdfa3801f6d97f53206a8ee67709",
+   "sha256": "68c696a414eda46b89b54da4fc27ce45ceb15f5e3bea9b701bb5be309a3ac2ba",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -375,8 +375,8 @@
    "w": 520,
    "h": 500,
    "file": "apps/metronome.w7app",
-   "size": 2142,
-   "sha256": "9f91c7b0df32e0e5292c41c386f5c1f3242287b757a5a1b221ab4155454b2142",
+   "size": 2161,
+   "sha256": "4bf2b9ba13763f2bf21511a63a866b0614e0f89802048db3f5069c5e7d3db65c",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -391,7 +391,7 @@
    "h": 440,
    "file": "apps/myip.w7app",
    "size": 1674,
-   "sha256": "4cfe53ce33a414da52f6259c870af77d60f9309540f80fa2df66fd15c593b71e",
+   "sha256": "2f23e1a2e2f995ad8358750b1954b153eeba3bfb99bdfcfa2c12fe7d13c2e741",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -406,7 +406,7 @@
    "h": 480,
    "file": "apps/notes.w7app",
    "size": 1964,
-   "sha256": "451d725d1cad0637b38054b4b0ea02c20f374c43d366cb70bcae532aaaff82cd",
+   "sha256": "cc7ebc3ffc19571f80510915a50bb613e030ac883e7cf01d48b8b9ebee183f82",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -421,7 +421,7 @@
    "h": 500,
    "file": "apps/passwordgen.w7app",
    "size": 1913,
-   "sha256": "984385b5091ca9a49dfe569ccbf611b497e54ae735ac4717dffae2949e5f3fad",
+   "sha256": "c51c05325a9f38b65cf26b7bc492a2f1b2d38b73bacc2e28e004e69ef3e30f2c",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -436,7 +436,7 @@
    "h": 400,
    "file": "apps/piano.w7app",
    "size": 2273,
-   "sha256": "55e1a5370ef24bebba706ae54e6a7923f6d88206d0d70f52f706d5c01a4f3b7c",
+   "sha256": "c3df6e85e83d79f85e62873af373594865026dc59a247d68fa454f08a0dafc1a",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -451,7 +451,7 @@
    "h": 500,
    "file": "apps/poetry.w7app",
    "size": 2893,
-   "sha256": "b857c7f68f7a0cb2c2c4fa693a0a0c0ab0ecdbd976de947b52e20e3f5020ce7e",
+   "sha256": "05861504efb0d613c5bc9ad0d6c1509c98568f422b695c662a25e0d18e206a92",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -466,7 +466,7 @@
    "h": 520,
    "file": "apps/pomodoro.w7app",
    "size": 1766,
-   "sha256": "c8a6e31dc598c2a21ec3f1493573d613c8e2a4a06e1a41dbf9697d90586e5dca",
+   "sha256": "38682b420ba8195831510beb93e7ab19ba3b4b21dd040e50bdbf7c1c4f0d07b5",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -481,7 +481,7 @@
    "h": 480,
    "file": "apps/pong.w7app",
    "size": 1845,
-   "sha256": "9df4594169b2e22422b05cf48f0b0cd198d5c2cbec4701e192e93ceb2e0c5169",
+   "sha256": "90750944c52ba5db05eada838daabb6f6cba898f3302759c698405093260c4df",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -496,7 +496,7 @@
    "h": 500,
    "file": "apps/proclist.w7app",
    "size": 1585,
-   "sha256": "8f8023058127a8ef1d37c5f7480dc66f2397b8ebb04f1ed43efce87835fdde91",
+   "sha256": "cfc35a80558931d896e8e4fbadcb70e513e0524aa4770859209cbb4cbea61c04",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -511,7 +511,7 @@
    "h": 520,
    "file": "apps/qrcodeapp.w7app",
    "size": 1878,
-   "sha256": "063fbb6b7b783cbca56fc4ea31b7958b8be437e08760f11fdd8448b0ce4f2c71",
+   "sha256": "22ff4913ebd9e112ed7ec5b069954a2c862d75a0223ad7280158820e119ecd12",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -526,7 +526,7 @@
    "h": 480,
    "file": "apps/rateconv.w7app",
    "size": 1935,
-   "sha256": "6743986cf1b5bc747fc9e5b5944c209dd22a5ca560b40ff1898113e2b8e7f8a3",
+   "sha256": "c4f071ddf33fb553cf9b27d83f2089a6171fcf824e4e856cf53e7b8a9ce26b9c",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -541,7 +541,7 @@
    "h": 480,
    "file": "apps/recipe.w7app",
    "size": 2710,
-   "sha256": "f29069013f35796662f1bc0c03d14b85acf878c413144619da08b012ceb9ca3a",
+   "sha256": "5e8c425b0aea1c5d9a0a173b69a5a48b866ebaa1bcff2521395f6021a6ff9e7f",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -556,7 +556,7 @@
    "h": 540,
    "file": "apps/regexlab.w7app",
    "size": 2260,
-   "sha256": "fcaf303dc965e1a5a050f6f90293232706b7d23676c77cab583168e79ad076ca",
+   "sha256": "ef52f129a140064a31622f991d728136de32df3d97a5617b1c47579ea717ce52",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -571,7 +571,7 @@
    "h": 500,
    "file": "apps/renamer.w7app",
    "size": 1964,
-   "sha256": "37eaa21b0f6b1a19e4f6384c28ce6e5e8d6be8120113cce46c6b5ac8b8359492",
+   "sha256": "dfc98ab533b8cad45f3a63363bb6460d5172ec4d9d8b0ccbd8dc7d4ecea3fc1d",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -586,7 +586,7 @@
    "h": 500,
    "file": "apps/scicalc.w7app",
    "size": 2208,
-   "sha256": "bd4a878b639d7dd50b8ecaffab033af321f3617f539fe76b157268c380d31ab5",
+   "sha256": "2e89164368194562fb3be56e2e88a56015931013e651d7c1a86ffadd446e1946",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -601,7 +601,7 @@
    "h": 540,
    "file": "apps/shooter.w7app",
    "size": 2084,
-   "sha256": "df60df3439f25afdda250d460122f8d94e2cca874d068d9a6a94daf653aa12df",
+   "sha256": "674e6348c09331553418492fbdcbe4935ba9688ffd929fd9d3f58069dcecd979",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -616,7 +616,7 @@
    "h": 540,
    "file": "apps/snake.w7app",
    "size": 1900,
-   "sha256": "3fcb77ee5962ce41bcd3d4641272c357f6170ac7939d532b9538824c17303d46",
+   "sha256": "66774f86eedf537c2f056bdd8a34e0a7372178f132790c8fb9b00df0ddebe86a",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -631,7 +631,7 @@
    "h": 480,
    "file": "apps/stopwatch.w7app",
    "size": 1322,
-   "sha256": "efb69f6a0001e456d5e9a697ad15827868a75f712c131d26511ac89be7077a73",
+   "sha256": "d4aa47a43471fb8a4021ca193b5b3809472dab939e91172aae654a9886fb9fc1",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -646,7 +646,7 @@
    "h": 560,
    "file": "apps/sudoku.w7app",
    "size": 1949,
-   "sha256": "28466b3a7187828a97e0cfcf1352fddacd7bce3a7067a393b54a3acf76183536",
+   "sha256": "3023eb3b4415befc8d403045a8dd8452a0aff1e439a05108ccd2a9ed5de79fa6",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -661,7 +661,7 @@
    "h": 480,
    "file": "apps/sysinfo.w7app",
    "size": 1801,
-   "sha256": "36577130940d192332493c47162244cc293401f2fa47c5e581ba4eb97282993e",
+   "sha256": "98ffd42b6a60113dbccd1fc138f71f277b111fbfde2f7f8818d4655384ac94f4",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -676,7 +676,7 @@
    "h": 520,
    "file": "apps/textreplace.w7app",
    "size": 2265,
-   "sha256": "08c4ebed53087bb51d4724f2604b7f07cb13c3dea32f7c58a6a1c357751ff35f",
+   "sha256": "5d9b2d66dfe7c1564d55f75d0dca07be2ad26f8994d60259a30bea95d5804db3",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -691,7 +691,7 @@
    "h": 480,
    "file": "apps/textstats.w7app",
    "size": 1731,
-   "sha256": "9435cf0cfd0f46cd69faf42e9f5377c4292faea159c4420f1739a72ff9c39d71",
+   "sha256": "141d5f06e4bc6da0d742cb99c0be3cd12ff39da63522f7831d54fc626eea5d0e",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -706,7 +706,7 @@
    "h": 520,
    "file": "apps/tictactoe.w7app",
    "size": 1847,
-   "sha256": "beeb42496bc740099410f2285b7a129ccd987f494e82dbdddb1a3eb6e1305e8c",
+   "sha256": "e2dd56b91f6dd8573ada00866e148cc631cab20dd0743fe32a46e290a93f13de",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -721,7 +721,7 @@
    "h": 460,
    "file": "apps/todo.w7app",
    "size": 1862,
-   "sha256": "22a07ede5a3cd13d98fb7fcfc88b21b82fecb406a39626318f80db22fbb0f3a0",
+   "sha256": "105d2af45c6142b23aa2b9b932f5619cc19b15438e3e3150fdd336d22704749a",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -736,7 +736,7 @@
    "h": 460,
    "file": "apps/tts.w7app",
    "size": 1604,
-   "sha256": "360b769ce44100e9556b94857357ce175dcce59dd43e8cf8e2ada208db16a344",
+   "sha256": "e9ffabbba770c28296b4b118fe6aa95ac71f541c4b7ee43221a2637dae74a764",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -751,7 +751,7 @@
    "h": 500,
    "file": "apps/unitconv.w7app",
    "size": 2187,
-   "sha256": "e212fdd42bef298565e3dd613636ec300e7b59dfb6efbe0748fba9831385c5c4",
+   "sha256": "41bb304c607716c2d64f152b5c998f6c0d004699d040e7b623d9246462c1fb08",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -765,8 +765,8 @@
    "w": 760,
    "h": 480,
    "file": "apps/vocab.w7app",
-   "size": 2221,
-   "sha256": "4343fa2ecb191bcf05178d17a9c1f95af5aa0a6510b73a7a99dad6417d9cccd2",
+   "size": 2230,
+   "sha256": "ae93fcdde01909a02d7c8530ba4f9bdcc3643d44fc1e761fb3f8ac78ffb0c5ea",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -781,7 +781,7 @@
    "h": 480,
    "file": "apps/weather.w7app",
    "size": 2697,
-   "sha256": "f8cc84e6f0c8cb9ce4520071652c4c0bd519b23c018631cdd097f2150d3e9ef5",
+   "sha256": "b6dd04fa9c33b3ff7239e433c77a4b72fb760f44fddd115172e452ffc8feb9f3",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -796,7 +796,7 @@
    "h": 480,
    "file": "apps/wordguess.w7app",
    "size": 2020,
-   "sha256": "d7da5b28a26e04d541671416ac6c24cb7697493e129673e1478730bf80580039",
+   "sha256": "3644ccfe6c56f2911420cca5fe4f504aadf2e321813d80c4e8161145a87efa37",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -811,7 +811,7 @@
    "h": 500,
    "file": "apps/worldclock.w7app",
    "size": 1704,
-   "sha256": "4b9d2c27bccfd1cadb3026bb194fff8a179366546913cc15e2229d8e9c6ef0ec",
+   "sha256": "aa93752a7bd0a0986b8ff2aa4ec0968fa885ebfac5f3ff2f22767b8eb7e564a2",
    "author": "aohu20",
    "updated": "2026-12-29"
   },
@@ -826,7 +826,7 @@
    "h": 520,
    "file": "apps/wrongbook.w7app",
    "size": 1963,
-   "sha256": "66c4e72a39c9df4a6d6b439ac4767d9d2644a6369ff522a44e32e07e170da324",
+   "sha256": "307d1c77ac0e51a3045fc34a7e7f0e2da987ba03a84aa4c5734966ce9970b7da",
    "author": "aohu20",
    "updated": "2026-12-29"
   }
