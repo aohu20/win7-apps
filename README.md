@@ -11,7 +11,7 @@
 - GitHub Raw: `https://raw.githubusercontent.com/aohu20/win7-apps/main/...`
 - ghfast 镜像: `https://ghfast.top/https://raw.githubusercontent.com/aohu20/win7-apps/main/...`
 
-下载完成后客户端校验 SHA256，再解压安装到 `Win7存储点位/Win7_Sim/应用商店/<id>/`。当前收录 55 款应用 + 10 个 AI 模型（共 65 个条目）。
+下载完成后客户端校验 SHA256，再解压安装到 `Win7存储点位/Win7_Sim/应用商店/<id>/`。当前收录 56 款应用 + 10 个 AI 模型（共 66 个条目）；每款应用配置唯一独立图标。新增「幸运转盘」，密码生成器 1.2 新增易混字符排除/批量生成/历史双击复制。
 
 
 ## AI 模型（Release models-v1）
