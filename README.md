@@ -1,0 +1,14 @@
+# Win7 应用商店独立云端（aohu20/win7-apps）
+
+这是 Windows 7 独立云端版 **V2.11 应用商店** 的独立云端仓库，与主程序仓库 `aohu20/win7` 分离。
+
+- `store.json`：应用商店清单（名称、分类、版本、大小、SHA256、下载路径）。
+- `apps/*.w7app`：可下载应用包（ZIP，内含 `main.py` 与 `README.txt`）。
+
+客户端从以下镜像读取清单与应用包：
+
+- jsDelivr: `https://cdn.jsdelivr.net/gh/aohu20/win7-apps@main/...`
+- GitHub Raw: `https://raw.githubusercontent.com/aohu20/win7-apps/main/...`
+- ghfast 镜像: `https://ghfast.top/https://raw.githubusercontent.com/aohu20/win7-apps/main/...`
+
+下载完成后客户端校验 SHA256，再解压安装到 `Win7存储点位/Win7_Sim/应用商店/<id>/`。当前收录 14 款应用。
