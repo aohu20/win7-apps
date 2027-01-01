@@ -1,8 +1,8 @@
 {
  "name": "Win7 应用商店独立云端",
- "version": 10,
- "updated": "2026-12-31",
- "notes": "新增「元素周期表」独立应用（118 种元素、搜索分类筛选、随机元素与信息复制）；字体预览器 1.1 新增收藏夹/仅看收藏、字体对照与示例文字实时预览修复；新增 ptable 独立图标。",
+ "version": 11,
+ "updated": "2027-01-01",
+ "notes": "新增「打字练习」独立应用（中英文 4 篇练习、实时对照高亮、WPM/正确率/用时统计、最佳纪录保存，typingtest 独立图标）；待办清单 1.2 新增高/中/低优先级、关键字搜索、状态筛选、仅看高优先级与编辑所选。",
  "source": "https://github.com/aohu20/win7-apps",
  "apps": [
   {
@@ -509,17 +509,17 @@
   {
    "id": "todo",
    "name": "待办清单",
-   "version": "1.1",
+   "version": "1.2",
    "category": "效率",
    "icon": "app_todo",
-   "desc": "添加、完成、删除待办事项，自动保存到应用目录的 todo.json；新增窗口置顶、一键复制当前内容和保存页面快照。",
-   "w": 560,
-   "h": 460,
+   "desc": "添加、完成、删除待办事项，支持高/中/低优先级（高优先红色标记）、关键字搜索、状态筛选（全部/未完成/已完成）、仅看高优先级与编辑所选（内容/优先级），数据自动保存到 todo.json；保留窗口置顶、一键复制当前内容和保存页面快照。",
+   "w": 620,
+   "h": 520,
    "file": "apps/todo.w7app",
-   "size": 3150,
-   "sha256": "4ca0a132333153b38d325f9e959da37f15701c26fff29ae157c2e3d5945b0d2e",
+   "size": 4537,
+   "sha256": "431f2b66ebe00b18b8b59a77df6593ed0682292e79e3a2cb30dd47c89b4926fd",
    "author": "aohu20",
-   "updated": "2026-12-29"
+   "updated": "2027-01-01"
   },
   {
    "id": "unitconv",
@@ -595,6 +595,22 @@
    "sha256": "96702d3ddb39ae4108b664677a6ee035222f441058dfebd6245af8fa10069b19",
    "author": "aohu20",
    "updated": "2026-12-29"
+  },
+  {
+   "id": "typingtest",
+   "name": "打字练习",
+   "version": "1.0",
+   "category": "学习",
+   "kind": "app",
+   "icon": "typingtest",
+   "desc": "内置中英文 4 篇练习文本，实时对照高亮正确/错误字符，统计进度、正确率、WPM 或字每分速度与用时，完成后自动保存每篇最佳纪录到应用目录 records.json。",
+   "w": 920,
+   "h": 680,
+   "author": "aohu20",
+   "file": "apps/typingtest.w7app",
+   "size": 4484,
+   "sha256": "d6f928685878ced0d03ff9e273e96c47d5bcec8a49f4fdd7aa49adcbad2e6ecd",
+   "updated": "2027-01-01"
   },
   {
    "id": "ai-distilbert-base-uncased",
