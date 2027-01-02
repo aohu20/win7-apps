@@ -11,7 +11,7 @@
 - GitHub Raw: `https://raw.githubusercontent.com/aohu20/win7-apps/main/...`
 - ghfast 镜像: `https://ghfast.top/https://raw.githubusercontent.com/aohu20/win7-apps/main/...`
 
-下载完成后客户端校验 SHA256，再解压安装到 `Win7存储点位/Win7_Sim/应用商店/<id>/`。当前收录 43 款应用 + 10 个 AI 模型（共 53 个条目）；每款应用配置唯一独立图标。最新新增「打字练习」（typingtest 独立图标，中英文 4 篇练习、实时对照高亮、WPM/正确率/用时统计与最佳纪录），待办清单迭代到 1.2（优先级、搜索、状态筛选与编辑所选）；上一轮新增「元素周期表」（ptable 独立图标）与字体预览器 1.1；新应用与迭代应用包发布在 Release `apps-v9`。
+下载完成后客户端校验 SHA256，再解压安装到 `Win7存储点位/Win7_Sim/应用商店/<id>/`。当前收录 44 款应用 + 10 个 AI 模型（共 54 个条目）；每款应用配置唯一独立图标。最新新增「推箱子」（sokoban 独立图标，7 个由简到难的可解关卡、方向键/WASD、撤销/重置/选关、步数与每关最佳成绩保存）；便签迭代到 1.2（标题/内容搜索、置顶常用、字符/行数统计、导出副本，并修复删除后列表选中错位与关闭前未落盘问题）；上一轮新增「打字练习」与待办清单 1.2；新应用与迭代应用包发布在 Release `apps-v10`。
 
 
 ## AI 模型（Release models-v1）

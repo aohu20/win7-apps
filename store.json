@@ -1,8 +1,8 @@
 {
  "name": "Win7 应用商店独立云端",
- "version": 11,
- "updated": "2027-01-01",
- "notes": "新增「打字练习」独立应用（中英文 4 篇练习、实时对照高亮、WPM/正确率/用时统计、最佳纪录保存，typingtest 独立图标）；待办清单 1.2 新增高/中/低优先级、关键字搜索、状态筛选、仅看高优先级与编辑所选。",
+ "version": 12,
+ "updated": "2027-01-02",
+ "notes": "新增「推箱子」（sokoban）独立应用：7 个可解关卡、方向键/WASD、撤销/重置/选关与最佳步数保存；便签迭代到 1.2：支持标题/内容搜索、置顶、字符/行数统计、导出副本并修复删除后列表选中错位与关闭前未落盘问题。",
  "source": "https://github.com/aohu20/win7-apps",
  "apps": [
   {
@@ -284,17 +284,17 @@
   {
    "id": "notes",
    "name": "便签",
-   "version": "1.1",
+   "version": "1.2",
    "category": "效率",
    "icon": "app_notes",
-   "desc": "黄色便签本，多便签管理、自动保存、新建与删除，数据保存在应用目录；新增窗口置顶、一键复制当前内容和保存页面快照。",
+   "desc": "黄色便签本，多便签管理、自动保存、新建与删除；1.2 新增按标题/内容实时搜索、置顶常用便签（★ 置顶排序）、字符/行数统计与导出副本，修复删除便签后列表高亮与内容不一致及关闭窗口前未落盘的问题；保留窗口置顶、一键复制与保存快照。",
    "w": 700,
    "h": 480,
    "file": "apps/notes.w7app",
-   "size": 3255,
-   "sha256": "f3d64b5056e99c5039a48b2c3e23bf59e4777d6ed1982820beb623a598786f62",
+   "size": 4689,
+   "sha256": "51e124fde402ebfedcbf0770df0b6a779748c6c8ee95aa0eb2d7ae02b46235a9",
    "author": "aohu20",
-   "updated": "2026-12-29"
+   "updated": "2027-01-02"
   },
   {
    "id": "passwordgen",
@@ -611,6 +611,22 @@
    "size": 4484,
    "sha256": "d6f928685878ced0d03ff9e273e96c47d5bcec8a49f4fdd7aa49adcbad2e6ecd",
    "updated": "2027-01-01"
+  },
+  {
+   "id": "sokoban",
+   "name": "推箱子",
+   "version": "1.0",
+   "category": "游戏",
+   "kind": "app",
+   "icon": "sokoban",
+   "desc": "内置 7 个由简到难的可解关卡，方向键或 WASD 推动木箱到金色目标点；支持撤销、重置、上一关/下一关与选关，统计步数与推箱次数并保存每关最佳成绩，过关提示，完全离线可玩。",
+   "w": 760,
+   "h": 640,
+   "file": "apps/sokoban.w7app",
+   "size": 4312,
+   "sha256": "1b880c47b7cebb4188f3b256ca73639bc7c6a88e7cd81c3797501b917934a93c",
+   "author": "aohu20",
+   "updated": "2027-01-02"
   },
   {
    "id": "ai-distilbert-base-uncased",
